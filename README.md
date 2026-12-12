@@ -57,7 +57,7 @@ LLM-backed summarizer, swap it in via a single `Provider` implementation.
 
 All screenshots below are captured from a locally-running demo and
 regenerated deterministically by
-[`scripts/take_screenshots.mjs`](scripts/take_screenshots.mjs).
+[`apps/web/scripts/take_screenshots.mjs`](apps/web/scripts/take_screenshots.mjs).
 
 ### Opportunities feed — faceted filtering + risk signals
 

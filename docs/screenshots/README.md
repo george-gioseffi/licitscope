@@ -7,17 +7,17 @@ changes meaningfully so the README never drifts away from the app.
 
 ## Regenerate
 
-```bash
-# 1. Start the full stack somewhere the browser can reach:
-make up                                   # docker compose, or
-make api & make web                       # local SQLite mode
+From the repository root, start the stack with `make up`. For the local
+SQLite setup, run `make api` and `make web` in separate terminals.
 
-# 2. One-off: install Playwright + Chromium inside apps/web:
+With the web app running on port `3000`, open a terminal at the repository
+root and run the capture script from `apps/web`.
+
+```bash
 cd apps/web
-npm i -D @playwright/test
+npm ci
 npx playwright install chromium
 
-# 3. Take the shots (run from apps/web so Node resolves @playwright/test):
 node scripts/take_screenshots.mjs \
     --base=http://127.0.0.1:3000 \
     --out=../../docs/screenshots
